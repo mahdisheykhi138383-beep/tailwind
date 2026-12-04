@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <!-- تنظیمات اولیه صفحه -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- فایل استایل Tailwind -->
+    <link rel="stylesheet" href="/assets/src/output.css">
+
+    <title>Document</title>
+</head>
+
+<body class="flex flex-col min-h-[100dvh]">
+
+    <!-- ==================== Header ==================== -->
+    
+<header class="relative z-50
+    bg-linear-to-r
+    from-[#3d3da7]
+    via-[#0a296a]
+    to-[#362416]
+    bg-[length:300%_300%]
+    animate-header-gradient
+    text-white
+    shadow-lg">
+
+    <div class="flex h-20 w-full items-center justify-between px-12">
+
+        <!-- لوگو -->
+        <a href="#home" class="h-12 w-12 shrink-0">
+            <img
+                src="/assets/img/New folder (3)/t1.jpg"
+                alt="لوگوی سایت"
+                class="h-full w-full rounded-full object-cover"
+            >
+        </a>
+
+        <!-- منوی دسکتاپ -->
+        <nav aria-label="ناوبری اصلی" class="hidden justify-center md:flex">
+
+            <ul class="flex items-center gap-8 lg:gap-12">
+
+                <li>
+                    <a href="#home" class="transition-colors hover:text-amber-400">
+                        خانه
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#about" class="transition-colors hover:text-amber-400">
+                        درباره ما
+                    </a>
+                </li>
+
+                <!-- منوی کشویی -->
+                <li class="group relative">
+
+                    <button class="flex cursor-pointer items-center gap-2 transition-colors hover:text-amber-400">
+                        منو
+                        <span class="inline-block rotate-90 text-sm transition-transform duration-300 group-hover:-rotate-90">
+                            &gt;
+                        </span>
+                    </button>
+
+                    <ul class="
+                        invisible absolute right-0 top-full z-50 mt-3
+                        flex max-h-0 min-w-40 flex-col overflow-hidden
+                        rounded-xl bg-slate-900 py-0 opacity-0 shadow-xl
+                        transition-all duration-300
+                        group-hover:visible group-hover:max-h-96 group-hover:py-2 group-hover:opacity-100
+                        group-focus-within:visible group-focus-within:max-h-96
+                        group-focus-within:py-2 group-focus-within:opacity-100
+                    ">
+
+                        <li><a href="#" class="block px-5 py-2 transition-colors hover:bg-slate-800 hover:text-amber-400">کتاب‌خوانی</a></li>
+                        <li><a href="#" class="block px-5 py-2 transition-colors hover:bg-slate-800 hover:text-amber-400">طراحی وب</a></li>
+                        <li><a href="#" class="block px-5 py-2 transition-colors hover:bg-slate-800 hover:text-amber-400">برنامه‌نویسی</a></li>
+                        <li><a href="#" class="block px-5 py-2 transition-colors hover:bg-slate-800 hover:text-amber-400">کامپیوتر</a></li>
+                        <li><a href="#" class="block px-5 py-2 transition-colors hover:bg-slate-800 hover:text-amber-400">HTML</a></li>
+                        <li><a href="#" class="block px-5 py-2 transition-colors hover:bg-slate-800 hover:text-amber-400">CSS</a></li>
+                        <li><a href="#" class="block px-5 py-2 transition-colors hover:bg-slate-800 hover:text-amber-400">JavaScript</a></li>
+                        <li><a href="#" class="block px-5 py-2 transition-colors hover:bg-slate-800 hover:text-amber-400">Tailwind</a></li>
+
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="#contact" class="transition-colors hover:text-amber-400">
+                        تماس با ما
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+
+        <!-- کنترل منوی موبایل -->
+        <input type="checkbox" id="mobile-menu" class="peer sr-only">
+
+        <!-- آیکون منوی موبایل -->
+        <label
+            for="mobile-menu"
+            class="h-10 w-10 cursor-pointer md:hidden"
+        >
+            <img
+                src="/assets/img/New folder (3)/4.jfif"
+                alt="باز کردن منو"
+                class="h-full w-full rounded-lg object-cover"
+            >
+        </label>
+
+        <!-- پس زمینه تیره منوی موبایل -->
+        <label
+            for="mobile-menu"
+            class="invisible fixed inset-0 z-40 bg-black/60 opacity-0 transition-opacity duration-300 peer-checked:visible peer-checked:opacity-100 md:hidden"
+        ></label>
+
+        <!-- منوی موبایل -->
+        <nav
+            aria-label="ناوبری موبایل"
+            class="
+                fixed right-0 top-0 z-50
+                h-dvh w-0 max-w-xs overflow-hidden
+                bg-slate-900 text-white shadow-2xl
+                transition-all duration-300
+                peer-checked:w-4/5
+                md:hidden
+            "
+        >
+
+            <!-- سربرگ منوی موبایل -->
+            <div class="flex h-20 items-center justify-between border-b border-white/10 px-5">
+
+                <span class="text-lg font-semibold">منوی سایت</span>
+
+                <label
+                    for="mobile-menu"
+                    class="cursor-pointer text-3xl text-white/70 transition-colors hover:text-red-400"
+                    aria-label="بستن منو"
+                >
+                    &times;
+                </label>
+
+            </div>
+
+            <ul class="flex flex-col gap-2 p-5">
+
+                <li>
+                    <a href="#home" class="block rounded-lg px-4 py-3 transition-colors hover:bg-white/10">
+                        خانه
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#about" class="block rounded-lg px-4 py-3 transition-colors hover:bg-white/10">
+                        درباره ما
+                    </a>
+                </li>
+
+                <!-- زیرمنوی موبایل -->
+                <li class="flex flex-col">
+
+                    <input type="checkbox" id="services-menu" class="peer sr-only">
+
+                    <label
+                        for="services-menu"
+                        class="cursor-pointer rounded-lg px-4 py-3 transition-colors hover:bg-white/10"
+                    >
+                        خدمات
+                    </label>
+
+                    <ul class="
+                        max-h-0 overflow-hidden rounded-lg bg-black/30
+                        transition-all duration-300
+                        peer-checked:mt-2 peer-checked:max-h-60
+                    ">
+
+                        <li><a href="#" class="block px-6 py-2 hover:text-amber-400">موز</a></li>
+                        <li><a href="#" class="block px-6 py-2 hover:text-amber-400">خیار</a></li>
+                        <li><a href="#" class="block px-6 py-2 hover:text-amber-400">هندوانه</a></li>
+                        <li><a href="#" class="block px-6 py-2 hover:text-amber-400">هویج</a></li>
+
+                    </ul>
+
+                </li>
+
+                <li>
+                    <a href="#contact" class="block rounded-lg px-4 py-3 transition-colors hover:bg-white/10">
+                        تماس با ما
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+    <!-- ==================== End Header ==================== -->
+
+
+    <!-- ==================== Main Content ==================== -->
+    <main id="home" class="
+            bg-[url('/assets/img/New%20folder%20(3)/c5.jpeg')]
+            bg-cover bg-center bg-no-repeat
+            bg-white/20 bg-blend-overlay
+            grow
+        ">
+
+        <!-- محتوای اصلی صفحه -->
+
+        <h2 class="text-sky-900 text-2xl text-center mt-4 mb-4 font-semibold">گالری تصاویر</h2>
+
+
+
+        <section id="imgSection"
+            class="mx-auto grid w-[90%] grid-cols-1 gap-4 bg-amber-500 p-8 md:grid-cols-3 xl:w-11/12">
+
+            <!-- تصویر اول -->
+            <div class="group relative aspect-[4/3] w-full shadow-md">
+
+                <a href="#pic1pop" class="block h-full w-full">
+                    <img src="/assets/img/New folder (3)/c3.jpeg" alt="تصویر نمونه"
+                        class="h-full w-full rounded-lg object-cover">
+
+                    <div
+                        class="absolute inset-0 rounded-lg bg-black/50 transition-all duration-500 group-hover:bg-black/0">
+                    </div>
+                </a>
+
+                <input type="text" placeholder="سرچ کنید"
+                    class="pointer-events-none absolute top-5 left-1/2 w-2/3 -translate-x-1/2 rounded-lg bg-amber-400 p-1 opacity-0 transition-opacity duration-500 group-hover:pointer-events-auto group-hover:opacity-100">
+
+            </div>
+
+            <!-- تصویر دوم -->
+            <div class="group relative aspect-[4/3] w-full shadow-md">
+
+                <a href="#pic2pop" class="block h-full w-full">
+                    <img src="/assets/img/New folder (3)/c1.jpeg" alt="تصویر نمونه"
+                        class="h-full w-full rounded-lg object-cover">
+
+                    <div
+                        class="absolute inset-0 rounded-lg bg-black/50 transition-all duration-500 group-hover:bg-black/0">
+                    </div>
+                </a>
+
+                <input type="text" placeholder="سرچ کنید"
+                    class="pointer-events-none absolute top-5 left-1/2 w-2/3 -translate-x-1/2 rounded-lg bg-amber-400 p-1 opacity-0 transition-opacity duration-500 group-hover:pointer-events-auto group-hover:opacity-100">
+
+            </div>
+
+            <!-- تصویر سوم -->
+            <div class="group relative aspect-[4/3] w-full shadow-md">
+
+                <a href="#pic3pop" class="block h-full w-full">
+                    <img src="/assets/img/New folder (3)/c4.jpeg" alt="تصویر نمونه"
+                        class="h-full w-full rounded-lg object-cover">
+
+                    <div
+                        class="absolute inset-0 rounded-lg bg-black/50 transition-all duration-500 group-hover:bg-black/0">
+                    </div>
+                </a>
+
+                <input type="text" placeholder="سرچ کنید"
+                    class="pointer-events-none absolute top-5 left-1/2 w-2/3 -translate-x-1/2 rounded-lg bg-amber-400 p-1 opacity-0 transition-opacity duration-500 group-hover:pointer-events-auto group-hover:opacity-100">
+
+            </div>
+
+            <!-- تصویر چهارم -->
+            <div class="group relative aspect-[4/3] w-full shadow-md">
+
+                <a href="#pic4pop" class="block h-full w-full">
+                    <img src="/assets/img/New folder (3)/c5.jpeg" alt="تصویر نمونه"
+                        class="h-full w-full rounded-lg object-cover">
+
+                    <div
+                        class="absolute inset-0 rounded-lg bg-black/50 transition-all duration-500 group-hover:bg-black/0">
+                    </div>
+                </a>
+
+                <input type="text" placeholder="سرچ کنید"
+                    class="pointer-events-none absolute top-5 left-1/2 w-2/3 -translate-x-1/2 rounded-lg bg-amber-400 p-1 opacity-0 transition-opacity duration-500 group-hover:pointer-events-auto group-hover:opacity-100">
+
+            </div>
+
+            <!-- تصویر پنجم -->
+            <div class="group relative aspect-[4/3] w-full shadow-md">
+
+                <a href="#pic5pop" class="block h-full w-full">
+                    <img src="/assets/img/New folder (3)/c3.jpeg" alt="تصویر نمونه"
+                        class="h-full w-full rounded-lg object-cover">
+
+                    <div
+                        class="absolute inset-0 rounded-lg bg-black/50 transition-all duration-500 group-hover:bg-black/0">
+                    </div>
+                </a>
+
+                <input type="text" placeholder="سرچ کنید"
+                    class="pointer-events-none absolute top-5 left-1/2 w-2/3 -translate-x-1/2 rounded-lg bg-amber-400 p-1 opacity-0 transition-opacity duration-500 group-hover:pointer-events-auto group-hover:opacity-100">
+
+            </div>
+
+        </section>
+
+
+
+        <!-- پاپ آپ تصویر اول -->
+        <div id="pic1pop"
+            class="fixed z-50 inset-0 bg-gray-900/90 w-full mx-auto md:w-8/12 flex flex-col justify-center items-center gap-4 p-6 opacity-0 invisible target:opacity-100 target:visible transition-all duration-700">
+
+            <a href="#imgSection" class="absolute inset-0"></a>
+
+            <img src="/assets/img/New folder (3)/c3.jpeg" alt="تصویر اول" class="relative z-10 w-full md:w-8/12">
+
+            <a href="#imgSection"
+                class="relative z-10 size-12 rounded-full bg-gray-500 flex items-center justify-center text-xl">❌</a>
+        </div>
+
+
+        <!-- پاپ آپ تصویر دوم -->
+        <div id="pic2pop"
+            class="fixed z-50 inset-0 bg-gray-900/90 w-full mx-auto md:w-8/12 flex flex-col justify-center items-center gap-4 p-6 opacity-0 invisible target:opacity-100 target:visible transition-all duration-700">
+
+            <a href="#imgSection" class="absolute inset-0"></a>
+
+            <img src="/assets/img/New folder (3)/c1.jpeg" alt="تصویر دوم" class="relative z-10 w-full md:w-8/12">
+
+            <a href="#imgSection"
+                class="relative z-10 size-12 rounded-full bg-gray-500 flex items-center justify-center text-xl">❌</a>
+        </div>
+
+
+        <!-- پاپ آپ تصویر سوم -->
+        <div id="pic3pop"
+            class="fixed z-50 inset-0 bg-gray-900/90 w-full mx-auto md:w-8/12 flex flex-col justify-center items-center gap-4 p-6 opacity-0 invisible target:opacity-100 target:visible transition-all duration-700">
+
+            <a href="#imgSection" class="absolute inset-0"></a>
+
+            <img src="/assets/img/New folder (3)/c4.jpeg" alt="تصویر سوم" class="relative z-10 w-full md:w-8/12">
+
+            <a href="#imgSection"
+                class="relative z-10 size-12 rounded-full bg-gray-500 flex items-center justify-center text-xl">❌</a>
+        </div>
+
+
+        <!-- پاپ آپ تصویر چهارم -->
+        <div id="pic4pop"
+            class="fixed z-50 inset-0 bg-gray-900/90 w-full mx-auto md:w-8/12 flex flex-col justify-center items-center gap-4 p-6 opacity-0 invisible target:opacity-100 target:visible transition-all duration-700">
+
+            <a href="#imgSection" class="absolute inset-0"></a>
+
+            <img src="/assets/img/New folder (3)/c5.jpeg" alt="تصویر چهارم" class="relative z-10 w-full md:w-8/12">
+
+            <a href="#imgSection"
+                class="relative z-10 size-12 rounded-full bg-gray-500 flex items-center justify-center text-xl">❌</a>
+        </div>
+
+
+        <!-- پاپ آپ تصویر پنجم -->
+        <div id="pic5pop"
+            class="fixed z-50 inset-0 bg-gray-900/90 w-full mx-auto md:w-8/12 flex flex-col justify-center items-center gap-4 p-6 opacity-0 invisible target:opacity-100 target:visible transition-all duration-700">
+
+            <a href="#imgSection" class="absolute inset-0"></a>
+
+            <img src="/assets/img/New folder (3)/c3.jpeg" alt="تصویر پنجم" class="relative z-10 w-full md:w-8/12">
+
+            <a href="#imgSection"
+                class="relative z-10 size-12 rounded-full bg-gray-500 flex items-center justify-center text-xl">❌</a>
+        </div>
+
+
+
+    </main>
+    <!-- ==================== End Main Content ==================== -->
+
+
+    <!-- ==================== Footer ==================== -->
+    <footer class="bg-blue-950 p-4">
+
+        <!-- اطلاعات تماس و لینک‌های پایانی -->
+
+    </footer>
+    <!-- ==================== End Footer ==================== -->
+
+</body>
+
+</html>

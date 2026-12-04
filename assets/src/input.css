@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+    font-family: 'B Nazanin';
+    src: url(/assets/B_NAZANIN/B-NAZANIN.TTF) format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vaziri';
+    src: url(/assets/vazir-font-v16.1.0/Vazir-Light.ttf) format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --font-nazanin: 'B Nazanin', sans-serif;
+    --font-vaziri: 'Vaziri', sans-serif;
+
+
+    --animate-updown: updown 1s ease-in-out infinite;
+
+    @keyframes updown {
+
+        0%,
+        50% {
+            transform: ;
+        }
+
+        100% {
+            transform: rotate(-3deg);
+        }
+    }
+
+    --animate-icon-bounce: icon-bounce 0.7s ease-out;
+
+    @keyframes icon-bounce {
+        0% {
+            transform: translateY(0);
+        }
+
+        30% {
+            transform: translateY(-5px);
+        }
+
+        60% {
+            transform: translateY(0);
+        }
+
+        80% {
+            transform: translateY(-2px);
+        }
+
+        100% {
+            transform: translateY(0);
+        }
+    }
+}
